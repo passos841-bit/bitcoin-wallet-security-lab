@@ -1,0 +1,24 @@
+node_modules
+
+# Credenciais e segredos
+.env
+.env.*
+*.key
+*.pem
+*.wif
+*.seed
+*mnemonic*.txt
+*private*key*.txt
+wallet.dat
+secrets/
+wallets/
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+*.bak
+coverage/
+.DS_Store
+
+# Documentacao original privada
+docs/README-original.md

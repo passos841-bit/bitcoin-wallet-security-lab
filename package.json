@@ -1,0 +1,20 @@
+{
+  "name": "bitcoin-wallet-security-lab",
+  "version": "1.0.0",
+  "description": "Bitcoin Cryptography and Blockchain Security Lab",
+  "main": "src/createWallet.js",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "node src/createWallet.js"
+  },
+  "keywords": [],
+  "author": "passos841-bit",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "bip32": "^4.0.0",
+    "bip39": "^3.1.2",
+    "bitcoinjs-lib": "^6.1.10",
+    "tiny-secp256k1": "^2.2.5"
+  },
+  "private": true
+}
